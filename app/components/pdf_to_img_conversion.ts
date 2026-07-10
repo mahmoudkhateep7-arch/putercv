@@ -1,5 +1,4 @@
 import type * as PdfJs from "pdfjs-dist";
-import { GlobalWorkerOptions } from "pdfjs-dist";
 
 export interface PdfConversionResult {
   imageUrl: string;
@@ -14,8 +13,10 @@ async function getPdfJs() {
   if (pdfjs) return pdfjs;
   if (loadingPromise) return loadingPromise;
 
+  // Dynamically import the entire library to keep the build server clean
   loadingPromise = import("pdfjs-dist").then((lib) => {
-    GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+    // FIX: Set workerSrc directly using the dynamically loaded module
+    lib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
     pdfjs = lib;
     return lib;
   });

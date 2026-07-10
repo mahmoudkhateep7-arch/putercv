@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+html,
+body {
+  scroll-behavior: smooth;
+}
+a:focus{
+  outline: none;
+  border: none;
+
+}
+@utility cv_section{
+
+  @apply  text-white px-5 min-[500px]:px-10 sm:px-5 py-16
+}
+@utility cvs_containre{
+
+  @apply max-w-300 mx-auto  grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5  
+}
+@utility bg-gradient{
+  background-image: linear-gradient(to left bottom  ,#274a41, #095d56ef);
+
+}
+@utility ats{
+  background-image: linear-gradient(to right,rgb(159, 164, 159),rgb(164, 150, 150) );
+}
+
+/* nav  */
+@utility nav_flex{
+  @apply bg-[#ece8e8] max-w-7xl mx-auto  flex text-black justify-between items-center py-4 lg:px-10 px-4 sm:px-5 md:px-8 rounded-full ;
+
+
+  
+}
+@utility cv_link{
+  @apply text-black   flex justify-center
+}
+@utility cv_container{
+
+  @apply border-4 bg-white  rounded-2xl w-full max-w-100 
+}
+
+@utility cv_text_circle_container{
+  @apply flex items-start justify-between 
+
+}
+@utility nav_logo_btn{
+  @apply text-base bg-clip-text hover:-translate-y-1 duration-300 transition-all from-red-500 via-blue-500 to-green-500 bg-linear-to-l text-transparent sm:text-lg font-semibold;
+
+
+
+}
+@utility cv_image_container{
+  @apply -translate-y-7 overflow-hidden border-t
+}
+@utility cv_image{
+  @apply h-88 max-sm:h-50 object-cover object-top w-full 
+}
+@utility cv_text_container{
+  @apply flex flex-col p-2 gap-2
+}
+@utility cv_company_name{
+  @apply text-xl font-semibold
+}
+@utility cv_svg_container{
+  @apply origin-top-right scale-75
+}
+@utility nav_bar{
+  @apply px-2 sm:px-4 pt-5 md:px-6 lg:px-0;
+
+}
+
+@utility nav_upload_btn{
+  @apply text-base sm:text-lg hover:-translate-y-1 duration-300 transition-all bg-blue-600 text-white px-4 py-2 rounded-full;
+}
+/* nav end  */
+
+
+/* hero */
+@utility hero{
+  @apply pt-6 px-6
+}
+@utility hero_flex_col{
+  @apply max-w-7xl mx-auto gap-4 flex flex-col   items-center  text-center
+}
+@utility hero_title{
+  @apply font-semibold text-3xl sm:text-4xl
+}
+@utility hero_sub_title{
+  @apply md:text-xl
+}
+/* hero end */
+
+
+
+
